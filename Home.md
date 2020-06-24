@@ -2,10 +2,12 @@
 
 Hey, I highly recommend to work with OpenCV documentation. 
 
+**Shortcuts:**
+[Vision](https://github.com/Th3NiKo/Football-players-detection/wiki/Vision)
+[Vision](https://github.com/Th3NiKo/Football-players-detection/wiki/Vision)
+[Vision](https://github.com/Th3NiKo/Football-players-detection/wiki/Vision)
 
-To do list
-- [x] Vision
-- [ ] Player
-- [ ] Neural network 
-- [ ] Kalman filter
-- [ ] All together
+
+Static sample video frame:![Sample frame](https://github.com/Th3NiKo/Football-players-detection/blob/master/images/wholeView.png?raw=true)
+
+# 
