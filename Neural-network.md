@@ -13,7 +13,7 @@ The idea is to manually find (easy to target) points and their translations. Lat
 ![Neural network points example](https://github.com/Th3NiKo/Football-players-detection/blob/master/images/neuralPoints.png?raw=true)
 
 ## Gradient representation
-It is possible to show how translation looks, using one gradient which will represent video frame. Below gradient image are presented translations to 2D field, using same colors as in bv
+It is possible to show how translation looks, using one gradient which will represent video frame. Below gradient image are presented translations to 2D field, using same colors as in gradient image
 
 **Video gradient representation**
 
