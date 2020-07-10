@@ -12,6 +12,8 @@ Hey, I highly recommend to work with OpenCV documentation.
 
 [Kalman filter](https://github.com/Th3NiKo/Football-players-detection/wiki/Kalman-filter)
 
+[Homography matrix](https://github.com/Th3NiKo/Football-players-detection/wiki/Homography)
+
 
 Static sample video frame:![Sample frame](https://github.com/Th3NiKo/Football-players-detection/blob/master/images/wholeView.png?raw=true)
 
